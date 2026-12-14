@@ -109,7 +109,7 @@ MonoBehaviour:
   speed: 10
   damage: 10
   direction: {x: 0, y: -1}
-  tagCible: Player
+  tagCible: Ennemy
   explosionPrefab: {fileID: 8331483429297676987, guid: 205f7d4c4543e11469db871265af57bf, type: 3}
   dureeExplosion: 0.5
 --- !u!50 &-5147923040684418631
