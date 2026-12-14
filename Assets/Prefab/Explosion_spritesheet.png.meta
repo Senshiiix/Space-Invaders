@@ -1,0 +1,393 @@
+fileFormatVersion: 2
+guid: 00414ed13d51abe4bba184de6916ebfc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5043723509625680603
+    second: Explosion_spritesheet_0
+  - first:
+      213: -6428737593944145209
+    second: Explosion_spritesheet_1
+  - first:
+      213: -8465102393266499383
+    second: Explosion_spritesheet_2
+  - first:
+      213: -2597747511630632718
+    second: Explosion_spritesheet_3
+  - first:
+      213: -138787041328076733
+    second: Explosion_spritesheet_4
+  - first:
+      213: -3492746606798148425
+    second: Explosion_spritesheet_5
+  - first:
+      213: -3254755215515113765
+    second: Explosion_spritesheet_6
+  - first:
+      213: -2031189086032278962
+    second: Explosion_spritesheet_7
+  - first:
+      213: 6434164124627120362
+    second: Explosion_spritesheet_8
+  - first:
+      213: -6641349045370768191
+    second: Explosion_spritesheet_9
+  - first:
+      213: 4857703102159427794
+    second: Explosion_spritesheet_10
+  - first:
+      213: -8717722510003957303
+    second: Explosion_spritesheet_11
+  - first:
+      213: 2810471613937095705
+    second: Explosion_spritesheet_12
+  - first:
+      213: 769596513510047523
+    second: Explosion_spritesheet_13
+  - first:
+      213: 7554592289095387510
+    second: Explosion_spritesheet_14
+  - first:
+      213: 1669317210238390414
+    second: Explosion_spritesheet_15
+  - first:
+      213: -4972053149079208943
+    second: Explosion_spritesheet_16
+  - first:
+      213: -3602692037585532541
+    second: Explosion_spritesheet_17
+  - first:
+      213: 1655487928784762170
+    second: Explosion_spritesheet_18
+  - first:
+      213: 2064653047762048311
+    second: Explosion_spritesheet_19
+  - first:
+      213: -4588327787347884700
+    second: Explosion_spritesheet_20
+  - first:
+      213: -8618998392839691723
+    second: Explosion_spritesheet_21
+  - first:
+      213: 3114647279463723592
+    second: Explosion_spritesheet_22
+  - first:
+      213: -5395743882195156033
+    second: Explosion_spritesheet_23
+  - first:
+      213: 6064918095541340469
+    second: Explosion_spritesheet_24
+  - first:
+      213: -4792434760164287117
+    second: Explosion_spritesheet_25
+  - first:
+      213: -1012270090932540302
+    second: Explosion_spritesheet_26
+  - first:
+      213: -4742430359588251097
+    second: Explosion_spritesheet_27
+  - first:
+      213: -4497895469047798942
+    second: Explosion_spritesheet_28
+  - first:
+      213: 4595238421400856340
+    second: Explosion_spritesheet_29
+  - first:
+      213: -7033185177366978281
+    second: Explosion_spritesheet_30
+  - first:
+      213: 4360827464005403199
+    second: Explosion_spritesheet_31
+  - first:
+      213: -4481801623336600412
+    second: Explosion_spritesheet_32
+  - first:
+      213: -8190453533237674097
+    second: Explosion_spritesheet_33
+  - first:
+      213: -4649750527001577355
+    second: Explosion_spritesheet_34
+  - first:
+      213: -239123815581438163
+    second: Explosion_spritesheet_35
+  - first:
+      213: -8746642792842566721
+    second: Explosion_spritesheet_36
+  - first:
+      213: 6549180890267760865
+    second: Explosion_spritesheet_37
+  - first:
+      213: 4149941530479204523
+    second: Explosion_spritesheet_38
+  - first:
+      213: 493158371592126714
+    second: Explosion_spritesheet_39
+  - first:
+      213: 4355518115283068481
+    second: Explosion_spritesheet_40
+  - first:
+      213: 6023273910669899953
+    second: Explosion_spritesheet_41
+  - first:
+      213: 2241302376383933774
+    second: Explosion_spritesheet_42
+  - first:
+      213: 3025625486635436663
+    second: Explosion_spritesheet_43
+  - first:
+      213: -7686642796579824207
+    second: Explosion_spritesheet_44
+  - first:
+      213: 5170875538310459639
+    second: Explosion_spritesheet_45
+  - first:
+      213: 2832348322770004276
+    second: Explosion_spritesheet_46
+  - first:
+      213: 9029304770665511670
+    second: Explosion_spritesheet_47
+  - first:
+      213: 4748906434023641470
+    second: Explosion_spritesheet_48
+  - first:
+      213: 6990681512748640142
+    second: Explosion_spritesheet_49
+  - first:
+      213: 3827166502801196124
+    second: Explosion_spritesheet_50
+  - first:
+      213: -54365119690555151
+    second: Explosion_spritesheet_51
+  - first:
+      213: 5929689521671554202
+    second: Explosion_spritesheet_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Explosion_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d8977d038110ab0800000000000000
+      internalID: -5043723509625680603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c282ce183988c6a0800000000000000
+      internalID: -6428737593944145209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c09a0e293ae58a80800000000000000
+      internalID: -8465102393266499383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8e911d662f2fbd0800000000000000
+      internalID: -2597747511630632718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 500
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3486636dbede21ef0800000000000000
+      internalID: -138787041328076733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 17c80c78b26c5dc4495fabe666924b7a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":1.0},"gridSpriteSize":{"x":500.0,"y":500.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Explosion_spritesheet_0: -5043723509625680603
+      Explosion_spritesheet_1: -6428737593944145209
+      Explosion_spritesheet_2: -8465102393266499383
+      Explosion_spritesheet_3: -2597747511630632718
+      Explosion_spritesheet_4: -138787041328076733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
