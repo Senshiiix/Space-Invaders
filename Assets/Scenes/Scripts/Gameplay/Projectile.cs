@@ -18,14 +18,12 @@ public class Projectile : MonoBehaviour
         rb.linearVelocity = direction.normalized * speed;
     }
 
-    private void FixedUpdate()
-    {
-        transform.Translate(Vector2.up * speed * Time.fixedDeltaTime);
-    }
-
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        HealthComponent health = collision.gameObject.GetComponent<HealthComponent>();
+        Debug.Log("Touché : " + collision.gameObject.name);
+
+        HealthComponent health = collision.gameObject.GetComponentInParent<HealthComponent>();
+        Debug.Log("HealthComponent trouvé : " + (health != null));
 
         if (health != null)
         {
@@ -33,11 +31,13 @@ public class Projectile : MonoBehaviour
             health.TakeDamage(damage);
         }
 
-        Destroy(gameObject); 
+        Destroy(gameObject);
     }
 
     private void Exploser(Vector3 position)
     {
+        Debug.Log("Explosion : prefab assigné = " + (explosionPrefab != null));
+
         if (explosionPrefab != null)
         {
             GameObject explosion = Instantiate(explosionPrefab, position, Quaternion.identity);
