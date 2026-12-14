@@ -14,6 +14,8 @@ public class PlayerAttack : MonoBehaviour
     }
     public void OnAttack(InputValue value)
     {
+        if (Time.timeScale == 0f) return;
+
         if (value.isPressed)
         {
             Instantiate(Projectile, FirePoint.position, FirePoint.rotation);
