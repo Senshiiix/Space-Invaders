@@ -12,7 +12,7 @@ public class Projectile : MonoBehaviour
 
     private void Start()
     {
-        Destroy(gameObject, 0.6f);
+        Destroy(gameObject, dureeDeVie); // Détruit le tir après 5s s'il ne touche rien
 
         GetComponent<Collider2D>().isTrigger = true;
 
@@ -25,21 +25,25 @@ public class Projectile : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         Debug.Log("Touché : " + other.gameObject.name + " / tag : " + other.tag + " / cible : " + tagCible);
-        Debug.Log("Touché : " + other.gameObject.name + " / tag : " + other.tag);
+
         if (!other.CompareTag(tagCible))
         {
             return;
         }
 
-        HealthComponent health = other.GetComponent<HealthComponent>();
+        HealthComponent health = other.GetComponentInParent<HealthComponent>();
 
         if (health != null)
         {
             Exploser(other.transform.position);
             health.TakeDamage(damage);
         }
+        else
+        {
+            Debug.LogWarning("Pas de HealthComponent sur " + other.gameObject.name);
+        }
 
-        Destroy(gameObject, dureeDeVie);
+        Destroy(gameObject); // Détruit le projectile immédiatement à l'impact
     }
 
     private void Exploser(Vector3 position)
@@ -48,6 +52,10 @@ public class Projectile : MonoBehaviour
         {
             GameObject explosion = Instantiate(explosionPrefab, position, Quaternion.identity);
             Destroy(explosion, dureeExplosion);
+        }
+        else
+        {
+            Debug.LogWarning("Explosion Prefab est vide dans l'Inspector du Projectile !");
         }
     }
 }
