@@ -4,6 +4,7 @@ public class Victoire : MonoBehaviour
 {
     [SerializeField] private Transform ennemis;
     [SerializeField] private GameObject texteVictoire;
+    [SerializeField] private GameObject fondSombre;
 
     private bool partieGagnee = false;
 
@@ -18,6 +19,7 @@ public class Victoire : MonoBehaviour
         {
             partieGagnee = true;
             Time.timeScale = 0f;
+            fondSombre.SetActive(true);
             texteVictoire.SetActive(true);
         }
     }

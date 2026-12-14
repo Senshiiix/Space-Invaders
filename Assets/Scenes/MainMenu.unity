@@ -1488,7 +1488,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5143b9d7e4c820e43a0589e1f21f080a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuShipAuto
-  Projectile: {fileID: 1193988428569445416, guid: d6bb0331c9542e74bbf4fa7eca58af5a, type: 3}
+  Projectile: {fileID: 1193988428569445416, guid: c182030691c9e724cb8bce4c3eaf3706, type: 3}
   vitesse: 2
   largeur: 5
 --- !u!1 &1749726353
