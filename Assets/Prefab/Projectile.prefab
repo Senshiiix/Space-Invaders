@@ -11,12 +11,8 @@ GameObject:
   - component: {fileID: 8109492100058386055}
   - component: {fileID: 4894977310722015740}
   - component: {fileID: 315036183253288954}
-<<<<<<< HEAD
-  - component: {fileID: -3952044163311702410}
-=======
   - component: {fileID: -5147923040684418631}
   - component: {fileID: 1405342643046005568}
->>>>>>> d519798fd5aeac249486194e9bf16af692ce2f44
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Untagged
@@ -86,10 +82,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.98742133, g: 0.98742133, b: 0.98742133, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -116,12 +112,7 @@ MonoBehaviour:
   tagCible: Ennemy
   explosionPrefab: {fileID: 8331483429297676987, guid: 205f7d4c4543e11469db871265af57bf, type: 3}
   dureeExplosion: 0.5
-<<<<<<< HEAD
-  direction: {x: 0, y: 1}
---- !u!50 &-3952044163311702410
-=======
 --- !u!50 &-5147923040684418631
->>>>>>> d519798fd5aeac249486194e9bf16af692ce2f44
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
@@ -136,11 +127,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-<<<<<<< HEAD
-  m_GravityScale: 0
-=======
   m_GravityScale: 1
->>>>>>> d519798fd5aeac249486194e9bf16af692ce2f44
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -151,9 +138,6 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-<<<<<<< HEAD
-  m_Constraints: 4
-=======
   m_Constraints: 0
 --- !u!61 &1405342643046005568
 BoxCollider2D:
@@ -201,4 +185,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2}
   m_EdgeRadius: 0
->>>>>>> d519798fd5aeac249486194e9bf16af692ce2f44

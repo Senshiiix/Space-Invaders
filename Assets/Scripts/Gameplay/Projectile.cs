@@ -8,6 +8,7 @@ public class Projectile : MonoBehaviour
     [SerializeField] private string tagCible = "Ennemy";
     [SerializeField] private GameObject explosionPrefab;
     [SerializeField] private float dureeExplosion = 0.5f;
+    [SerializeField] private float dureeDeVie = 5f;
 
     private void Start()
     {
@@ -38,7 +39,7 @@ public class Projectile : MonoBehaviour
             health.TakeDamage(damage);
         }
 
-        Destroy(gameObject);
+        Destroy(gameObject, dureeDeVie);
     }
 
     private void Exploser(Vector3 position)
