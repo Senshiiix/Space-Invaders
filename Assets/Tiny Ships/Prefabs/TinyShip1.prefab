@@ -20,7 +20,7 @@ GameObject:
   - component: {fileID: 6117023228445877112}
   m_Layer: 0
   m_Name: TinyShip1
-  m_TagString: Untagged
+  m_TagString: Ennemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -445,6 +445,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79220dd5c7f4ebc47b38bcd2fc222d66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthComponent
-  healthValueMax: 1
-  healthValue: 1
-  points: 0
+  healthValueMax: 10
+  healthValue: 10
+  points: 5

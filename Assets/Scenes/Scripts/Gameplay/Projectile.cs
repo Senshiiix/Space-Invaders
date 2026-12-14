@@ -16,12 +16,14 @@ public class Projectile : MonoBehaviour
         GetComponent<Collider2D>().isTrigger = true;
 
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
+        rb.bodyType = RigidbodyType2D.Dynamic;
         rb.gravityScale = 0f;
         rb.linearVelocity = direction.normalized * speed;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log("Touché : " + other.gameObject.name + " / tag : " + other.tag + " / cible : " + tagCible);
         Debug.Log("Touché : " + other.gameObject.name + " / tag : " + other.tag);
         if (!other.CompareTag(tagCible))
         {
