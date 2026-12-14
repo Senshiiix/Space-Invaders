@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class HealthComponent : MonoBehaviour
 {
-    [SerializeField] private int healthValueMax = 100;
+    [SerializeField] private int healthValueMax = 1;
     [SerializeField] private int healthValue;
+    [SerializeField] private int points = 0; 
 
     private void Start()
     {
@@ -16,6 +17,7 @@ public class HealthComponent : MonoBehaviour
 
         if (healthValue <= 0)
         {
+            ScoreManager.score += points;
             Destroy(gameObject);
         }
     }
