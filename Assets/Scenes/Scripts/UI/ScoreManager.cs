@@ -7,6 +7,11 @@ public class ScoreManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI scoreText;
 
+    private void Awake()
+    {
+        score = 0;
+    }
+
     private void Update()
     {
         scoreText.text = "Score : " + score;
