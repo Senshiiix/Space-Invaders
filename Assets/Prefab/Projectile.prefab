@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8109492100058386055}
   - component: {fileID: 4894977310722015740}
-  - component: {fileID: 5197587435739938953}
+  - component: {fileID: 315036183253288954}
   m_Layer: 0
   m_Name: Projectile
   m_TagString: Untagged
@@ -92,7 +92,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &5197587435739938953
+--- !u!114 &315036183253288954
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -101,7 +101,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1193988428569445416}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8a661d69989d37848a7b30706bf5ab19, type: 3}
+  m_Script: {fileID: 11500000, guid: f1319b9efe498834d89d557ccd9e8dd0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
+  m_EditorClassIdentifier: Assembly-CSharp::Projectile
   speed: 10
+  damage: 10
+  explosionPrefab: {fileID: 8331483429297676987, guid: 205f7d4c4543e11469db871265af57bf, type: 3}
+  dureeExplosion: 0.5
+  direction: {x: 0, y: 1}

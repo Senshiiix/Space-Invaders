@@ -11,9 +11,16 @@ public class Projectile : MonoBehaviour
 
     private void Start()
     {
+        Destroy(gameObject, 3f);
+
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         rb.gravityScale = 0f;
         rb.linearVelocity = direction.normalized * speed;
+    }
+
+    private void FixedUpdate()
+    {
+        transform.Translate(Vector2.up * speed * Time.fixedDeltaTime);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
