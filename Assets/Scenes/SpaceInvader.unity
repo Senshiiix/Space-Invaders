@@ -265,6 +265,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 794d025aa2df47047905443aac91935f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  pausePanel: {fileID: 1891889674}
+  nomScene: MainMenu
 --- !u!1 &45898781
 GameObject:
   m_ObjectHideFlags: 0
@@ -964,6 +966,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5361f88fe2646c4a95004e23fa978d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverEffect
+  zoom: 1.1
 --- !u!1 &395210696
 GameObject:
   m_ObjectHideFlags: 0
@@ -995,6 +998,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee17dffce330c5e4488716f5b39dbc37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnnemyMovement
+  speed: 1.5
+  descente: 0.5
+  limiteGauche: -8
+  limiteDroite: 8
 --- !u!114 &395210698
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1007,6 +1014,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd9311940789aac4abd945a46d7c8107, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnnemyCreation
+  ennemyPrefab: {fileID: 6548030743761368516, guid: 37f603d66e1d8364b95c962024ed619e, type: 3}
+  lignes: 3
+  colonnes: 5
+  espacementX: 1.5
+  espacementY: 1.5
 --- !u!4 &395210699
 Transform:
   m_ObjectHideFlags: 0
@@ -1034,6 +1046,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c6f7dd3836354ef48aa039a553125127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnnemyShoot
+  projectilePrefab: {fileID: 1193988428569445416, guid: 5841cb62b637cd4429738f5320805905, type: 3}
+  delaiEntreTirs: 0.8
+  nombreDeTireurs: 3
+  decalage: 0.8
 --- !u!1 &700291011
 GameObject:
   m_ObjectHideFlags: 0
@@ -1320,6 +1336,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7a7d9d3937c93b4188ee492ba27b598, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  speed: 5
 --- !u!114 &1018189108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1895,6 +1912,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5361f88fe2646c4a95004e23fa978d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverEffect
+  zoom: 1.1
 --- !u!1 &1891889674
 GameObject:
   m_ObjectHideFlags: 0
@@ -1912,7 +1930,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1891889675
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2023,6 +2041,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8863eadb3cbea8342aa57b8d69f283da, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  scoreText: {fileID: 1898635172}
 --- !u!114 &1898635172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2755,6 +2774,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 079e9624554ada0409779c0325eecf2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
+  Projectile: {fileID: 1193988428569445416, guid: c182030691c9e724cb8bce4c3eaf3706, type: 3}
+  FirePoint: {fileID: 25354292}
 --- !u!114 &8887388667944862602
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2767,6 +2788,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79220dd5c7f4ebc47b38bcd2fc222d66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthComponent
+  healthValueMax: 100
+  healthValue: 100
+  points: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

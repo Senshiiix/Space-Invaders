@@ -618,6 +618,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5361f88fe2646c4a95004e23fa978d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverEffect
+  zoom: 1.1
 --- !u!1 &1107284148
 GameObject:
   m_ObjectHideFlags: 0
@@ -650,6 +651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c994d6f6ff986474abe080bd08f937ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
+  SceneJeu: SpaceInvader
 --- !u!114 &1107284150
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1483,10 +1485,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1704417556}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9fbc8eb2c9c26a4185f49834a150611, type: 3}
+  m_Script: {fileID: 11500000, guid: 5143b9d7e4c820e43a0589e1f21f080a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuShipAuto
-  Projectile: {fileID: 1193988428569445416, guid: c182030691c9e724cb8bce4c3eaf3706, type: 3}
+  Projectile: {fileID: 1193988428569445416, guid: d6bb0331c9542e74bbf4fa7eca58af5a, type: 3}
   vitesse: 2
   largeur: 5
 --- !u!1 &1749726353
@@ -1635,6 +1637,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5361f88fe2646c4a95004e23fa978d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHoverEffect
+  zoom: 1.1
 --- !u!1 &1948218531
 GameObject:
   m_ObjectHideFlags: 0
