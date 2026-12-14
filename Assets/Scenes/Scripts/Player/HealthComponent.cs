@@ -18,6 +18,12 @@ public class HealthComponent : MonoBehaviour
         if (healthValue <= 0)
         {
             ScoreManager.score += points;
+
+            if (CompareTag("Player"))
+            {
+                GameOver.ArreterLeJeu();
+            }
+
             Destroy(gameObject);
         }
     }
