@@ -818,6 +818,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 762209814863994000, guid: f7db1ca93afe219479a997ea021d2ef2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1018189107}
+    - targetCorrespondingSourceObject: {fileID: 762209814863994000, guid: f7db1ca93afe219479a997ea021d2ef2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1018189121}
+    - targetCorrespondingSourceObject: {fileID: 762209814863994000, guid: f7db1ca93afe219479a997ea021d2ef2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1018189122}
   m_SourcePrefab: {fileID: 100100000, guid: f7db1ca93afe219479a997ea021d2ef2, type: 3}
 --- !u!1 &954749425
 GameObject:
@@ -1071,6 +1077,33 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &1018189121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018189094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79220dd5c7f4ebc47b38bcd2fc222d66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthComponent
+  healthValueMax: 100
+  healthValue: 100
+--- !u!114 &1018189122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018189094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a661d69989d37848a7b30706bf5ab19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectileTest
+  speed: 10
 --- !u!1 &1734368112
 GameObject:
   m_ObjectHideFlags: 0
