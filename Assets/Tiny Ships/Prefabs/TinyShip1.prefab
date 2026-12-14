@@ -32,15 +32,16 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 1, y: 0, z: 0, w: 0}
+  m_LocalPosition: {x: -0.48, y: 0.526, z: 0}
+  m_LocalScale: {x: 3.3102722, y: 3.3102722, z: 3.3102722}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
 --- !u!212 &6464927853129237191
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -56,6 +57,11 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -77,9 +83,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Sprite: {fileID: -1970478854, guid: a7ce3134d4b14bf4da8c05a0f1dc0565, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -89,11 +97,10 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!95 &1067546767922107834
 Animator:
-  serializedVersion: 5
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -107,6 +114,7 @@ Animator:
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
@@ -120,6 +128,7 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -143,7 +152,8 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 1
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
   m_Offset: {x: -0.0783554, y: -0.06980616}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,7 +164,6 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 0.064165056, y: 0.09126353}
   m_EdgeRadius: 0
 --- !u!61 &4671561611294513146
@@ -165,6 +174,7 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -188,7 +198,8 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 1
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
   m_Offset: {x: 0.000320673, y: -0.014151484}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,7 +210,6 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 0.09954262, y: 0.15845877}
   m_EdgeRadius: 0
 --- !u!61 &1396648813956679824
@@ -210,6 +220,7 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -233,7 +244,8 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 1
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
   m_Offset: {x: 0.079187036, y: -0.070121676}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -244,7 +256,6 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 0.06377685, y: 0.08935779}
   m_EdgeRadius: 0
 --- !u!61 &3075440793716087795
@@ -255,6 +266,7 @@ BoxCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -278,7 +290,8 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 1
+  m_CompositeOperation: 1
+  m_CompositeOrder: 0
   m_Offset: {x: -0.00027760863, y: 0.088077426}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -289,12 +302,11 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  serializedVersion: 2
   m_Size: {x: 0.039114892, y: 0.056100845}
   m_EdgeRadius: 0
 --- !u!50 &1831130594934243174
 Rigidbody2D:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -305,8 +317,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -327,6 +339,7 @@ CompositeCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6548030743761368516}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -350,7 +363,8 @@ CompositeCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_GeometryType: 0
   m_GenerationType: 0
@@ -358,62 +372,62 @@ CompositeCollider2D:
   m_ColliderPaths:
   - m_Collider: {fileID: 7896419274718378118}
     m_ColliderPaths:
-    - - X: -462728
-        Y: -241743
-      - X: -1104379
-        Y: -241743
-      - X: -1104379
-        Y: -1154379
-      - X: -462728
-        Y: -1154379
+    - - X: -1531758
+        Y: 3821309
+      - X: -3655796
+        Y: 3821309
+      - X: -3655796
+        Y: 800238
+      - X: -1531758
+        Y: 800238
   - m_Collider: {fileID: 4671561611294513146}
     m_ColliderPaths:
-    - - X: 500919
-        Y: 650779
-      - X: -494506
-        Y: 650779
-      - X: -494506
-        Y: -933808
-      - X: 500919
-        Y: -933808
+    - - X: 1658181
+        Y: 3091161
+      - X: -1636950
+        Y: 3091161
+      - X: -1636950
+        Y: -2154255
+      - X: 1658181
+        Y: -2154255
   - m_Collider: {fileID: 1396648813956679824}
     m_ColliderPaths:
-    - - X: 1110754
-        Y: -254427
-      - X: 472986
-        Y: -254427
-      - X: 472986
-        Y: -1148005
-      - X: 1110754
-        Y: -1148005
+    - - X: 3676900
+        Y: 3800211
+      - X: 1565712
+        Y: 3800211
+      - X: 1565712
+        Y: 842225
+      - X: 3676900
+        Y: 842225
   - m_Collider: {fileID: 3075440793716087795}
     m_ColliderPaths:
-    - - X: 192798
-        Y: 1161278
-      - X: -198350
-        Y: 1161278
-      - X: -198350
-        Y: 600270
-      - X: 192798
-        Y: 600270
+    - - X: 638215
+        Y: -1987057
+      - X: -656594
+        Y: -1987057
+      - X: -656594
+        Y: -3844148
+      - X: 638215
+        Y: -3844148
   m_CompositePaths:
     m_Paths:
-    - - {x: -0.0463021, y: -0.1154379}
-      - {x: -0.0462434, y: -0.0933808}
-      - {x: 0.0472986, y: -0.0934102}
-      - {x: 0.047327902, y: -0.1148005}
-      - {x: 0.1110754, y: -0.1147712}
-      - {x: 0.1110461, y: -0.0254427}
-      - {x: 0.0500919, y: -0.0254133}
-      - {x: 0.0500626, y: 0.0650779}
-      - {x: 0.0192798, y: 0.0651073}
-      - {x: 0.019250501, y: 0.116127804}
-      - {x: -0.019835, y: 0.1160985}
-      - {x: -0.0198644, y: 0.0650779}
-      - {x: -0.049450602, y: 0.0650486}
-      - {x: -0.049480002, y: -0.024174301}
-      - {x: -0.1104379, y: -0.0242036}
-      - {x: -0.110408604, y: -0.1154379}
+    - - {x: 0.0637922, y: -0.3844148}
+      - {x: 0.0638509, y: -0.2154255}
+      - {x: 0.1658181, y: -0.2153962}
+      - {x: 0.1658475, y: 0.0842225}
+      - {x: 0.36769, y: 0.0842518}
+      - {x: 0.3676607, y: 0.3800211}
+      - {x: 0.1565712, y: 0.3799918}
+      - {x: 0.1565418, y: 0.3091161}
+      - {x: -0.1531758, y: 0.3091455}
+      - {x: -0.1532051, y: 0.3821309}
+      - {x: -0.3655796, y: 0.3821016}
+      - {x: -0.3655503, y: 0.0800238}
+      - {x: -0.16369501, y: 0.0799944}
+      - {x: -0.1636657, y: -0.2154255}
+      - {x: -0.065659404, y: -0.2154549}
+      - {x: -0.0656301, y: -0.3844148}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0

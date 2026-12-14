@@ -29,7 +29,7 @@ public class EnnemyCreation : MonoBehaviour
     private void CreerEnnemi(int ligne, int colonne)
     {
         Vector3 position = CalculerPosition(ligne, colonne);
-        Instantiate(ennemyPrefab, position, Quaternion.identity, transform);
+        Instantiate(ennemyPrefab, position, ennemyPrefab.transform.rotation, transform);
     }
 
     private Vector3 CalculerPosition(int ligne, int colonne)
